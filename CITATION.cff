@@ -14,7 +14,7 @@ authors:
     email: 64.69.76.69.74.m@gmail.com
 repository-code: "https://github.com/DivitMittal/CARLA-Autonomous-Driving"
 url: "https://github.com/DivitMittal/CARLA-Autonomous-Driving"
-license: MIT
+license-url: "https://github.com/DivitMittal/CARLA-Autonomous-Driving/blob/main/LICENSE"
 keywords:
   - autonomous-driving
   - carla-simulator
